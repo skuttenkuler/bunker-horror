@@ -1,0 +1,61 @@
+# ========================
+# Unity generated folders
+# ========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# ========================
+# Asset meta data
+# ========================
+# Keep meta files
+!*.meta
+
+# ========================
+# OS generated files
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# ========================
+# IDE / Editor files
+# ========================
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ========================
+# Unity Collaborate
+# ========================
+.collabignore
+
+# ========================
+# Crash reports
+# ========================
+sysinfo.txt
+
+# ========================
+# Addressables & Cache
+# ========================
+**/Assets/AddressableAssetsData/*/*.bin*
+**/Assets/AddressableAssetsData/*/*.json*
+
